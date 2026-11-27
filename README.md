@@ -64,18 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TestChimp provides an AI‑augmented QA platform that captures intent, plans test coverage as code, and uses autonomous agents to generate, run, and evaluate tests across web and mobile applications. It offers features like MeetBots for decision capture, AgentWatch for requirement tracking, and a security‑focused loop that measures coverage, UX posture, and performance. Teams can start with a free trial, integrate with popular coding agents, and maintain test artifacts in their own repositories.
+TestChimp provides an AI‑driven QA platform that captures intent, generates test plans as code, and uses autonomous agents to measure coverage, posture, and security across web, mobile, and multi‑platform applications. It offers features like MeetBots, AgentWatch, and a trust center with SOC 2 Type II compliance, aiming to give teams release confidence through automated testing and governance.
 
-**Areas:** QA · Release Governance · Agent‑Driven Testing
+**Areas:** AI · QA · Testing · Automation · Agent
 
 ## TestChimp on APIs.io
 
 Everything profiled for TestChimp is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/testchimp-io/](https://apis.io/providers/testchimp-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [TestChimp API](https://apis.io/apis/testchimp-io/testchimp-api/) — Programmatic integration API reference
-- [TestChimp API](https://apis.io/apis/testchimp-io/testchimp-io-api/) — TestChimp API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+- [TestChimp API](https://apis.io/apis/testchimp-io/testchimp-api/) — Interactive TestChimp API reference for programmatic integration.
 
 ### Published properties
 
@@ -87,33 +86,10 @@ Event-driven and webhook contracts.
 
 - [Testchimp Io Webhooks](https://apis.io/asyncapis/testchimp-io/testchimp-io-webhooks/)
 
-#### JSON Schema (5)
-
-The data models the API reads and writes.
-
-- [PostApiV1ExportsAdvancedRequest](https://apis.io/schemas/testchimp-io/testchimp-io-post-api-v1-exports-advanced-request/)
-- [PostApiV1ExportsAdvancedResponse](https://apis.io/schemas/testchimp-io/testchimp-io-post-api-v1-exports-advanced-response/)
-- [PostRequest](https://apis.io/schemas/testchimp-io/testchimp-io-post-request/)
-- [PostWebhooksPartnerRequest](https://apis.io/schemas/testchimp-io/testchimp-io-post-webhooks-partner-request/)
-- [PostWebhooksPartnerResponse](https://apis.io/schemas/testchimp-io/testchimp-io-post-webhooks-partner-response/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Testchimp Io Context](https://apis.io/jsonld/testchimp-io/testchimp-io-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [TestChimp API Rules](https://apis.io/rules/testchimp-io/testchimp-io-rules/)
-
-#### Security (2)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [TestChimp Authentication](https://apis.io/security/testchimp-io/testchimp-io-authentication/)
 - [TestChimp Domain Security](https://apis.io/security/testchimp-io/testchimp-io-domain-security/)
 
 #### Plans and pricing (1)
@@ -127,7 +103,7 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://testchimp.io/)
-- [Documentation](https://testchimp.io/docs/)
+- [Documentation](https://testchimp.io/docs/introduction/quick-intro/)
 - [Getting started](https://testchimp.io/docs/introduction/organization/)
 - [API reference](https://testchimp.io/docs/programmatic-integration/api-reference/)
 - [Pricing](https://testchimp.io/pricing)
@@ -139,18 +115,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.6** — strong · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 42.8** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 62.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 21.4 |
-| Developer ergonomics | 50.0 |
+| Discoverability | 67.9 |
+| Contract quality | 39.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 38.1 |
 | Access clarity | 54.9 |
 
-**Agent readiness 33.6** — agent-ready
+**Agent readiness 19.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,29 +134,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | served (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | verified |
+| Event Surface Described | unknown |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | served (partial credit) |
+| Delegated Identity | — |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | yes |
+| Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/testchimp-io/](https://apis.io/providers/testchimp-io/).
 
